@@ -11,9 +11,14 @@
     {
       "name": "ivrit-transcribe",
       "source": "./plugins/ivrit-transcribe",
-      "description": "תמלול הקלטות בעברית עם המודל המלא של ivrit.ai על נקודת קצה פרטית ב-RunPod בחשבון שלך, כולל הפרדת דוברים. כולל סקיל אחד ושתי פקודות.",
+      "description": "תמלול הקלטות בעברית עם המודל המלא של ivrit.ai, כולל הפרדת דוברים, על שרת בחשבון ה-RunPod שלך. דורש חשבון RunPod עם יתרה ומפתח API. כולל סקיל אחד ושתי פקודות.",
       "category": "productivity",
-      "tags": ["hebrew", "transcription", "ivrit.ai", "runpod"],
+      "tags": [
+        "hebrew",
+        "transcription",
+        "ivrit.ai",
+        "runpod"
+      ],
       "author": {
         "name": "Chaim Marcus",
         "email": "chaim@marcus-law.co.il"
