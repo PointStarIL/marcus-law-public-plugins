@@ -1,0 +1,23 @@
+{
+  "name": "marcus-law-public",
+  "owner": {
+    "name": "Chaim Marcus",
+    "email": "chaim@marcus-law.co.il"
+  },
+  "metadata": {
+    "description": "פלאגאינים ציבוריים של משרד עורכי דין חיים מרכוס לשימוש חופשי"
+  },
+  "plugins": [
+    {
+      "name": "ivrit-transcribe",
+      "source": "./plugins/ivrit-transcribe",
+      "description": "תמלול הקלטות בעברית עם המודל המלא של ivrit.ai על נקודת קצה פרטית ב-RunPod בחשבון שלך, כולל הפרדת דוברים. כולל סקיל אחד ושתי פקודות.",
+      "category": "productivity",
+      "tags": ["hebrew", "transcription", "ivrit.ai", "runpod"],
+      "author": {
+        "name": "Chaim Marcus",
+        "email": "chaim@marcus-law.co.il"
+      }
+    }
+  ]
+}

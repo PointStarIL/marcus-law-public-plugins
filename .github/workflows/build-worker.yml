@@ -1,0 +1,63 @@
+name: Build RunPod worker image
+
+# Builds workers/ivrit-transcribe and publishes it to GitHub Container Registry.
+# Tag a release as worker-v1.0.0 to publish ghcr.io/<owner>/ivrit-transcribe-worker:1.0.0.
+on:
+  push:
+    tags: ["worker-v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Image version tag (e.g. 1.0.0)"
+        required: true
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Free disk space (the image is large)
+        uses: jlumbroso/free-disk-space@v1.3.1
+        with:
+          tool-cache: true
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: true
+          swap-storage: true
+
+      - uses: actions/checkout@v4
+
+      - name: Resolve version
+        id: v
+        run: |
+          if [ -n "${{ github.event.inputs.version }}" ]; then
+            echo "version=${{ github.event.inputs.version }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=${GITHUB_REF_NAME#worker-v}" >> "$GITHUB_OUTPUT"
+          fi
+          echo "image=ghcr.io/$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')/ivrit-transcribe-worker" >> "$GITHUB_OUTPUT"
+
+      - uses: docker/setup-buildx-action@v3
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: docker/build-push-action@v6
+        with:
+          context: workers/ivrit-transcribe
+          platforms: linux/amd64
+          push: true
+          tags: |
+            ${{ steps.v.outputs.image }}:${{ steps.v.outputs.version }}
+            ${{ steps.v.outputs.image }}:latest
+          labels: |
+            org.opencontainers.image.source=https://github.com/${{ github.repository }}
+            org.opencontainers.image.description=RunPod serverless worker for Hebrew transcription (ivrit.ai)
+            org.opencontainers.image.licenses=MIT
