@@ -35,14 +35,15 @@
 /plugin install <שם-הפלאגאין>@marcus-law-public
 ```
 
-**באפליקציית Claude למחשב (Windows או Mac), בלשונית Code:**
+**באפליקציית Claude למחשב (Windows או Mac):**
 
-1. פותחים סשן מקומי בלשונית **Code**.
-2. שולחים בתיבת ההודעה: `/plugin marketplace add PointStarIL/marcus-law-public-plugins`
-3. לוחצים על **+** שליד תיבת ההודעה ובוחרים **Add plugins** (או **Plugins** ואז **Browse plugins**).
-4. בוחרים את הפלאגאין ומתקינים לחשבון שלכם (user).
+1. פותחים את **Settings** (מהתפריט שליד השם, בפינה השמאלית התחתונה) ונכנסים ל-**Plugins**.
+2. בוחרים **Add marketplace** ומזינים `PointStarIL/marcus-law-public-plugins` (או את הכתובת המלאה `https://github.com/PointStarIL/marcus-law-public-plugins`).
+3. הפלאגאינים של המרקטפלייס מופיעים ברשימה. בוחרים פלאגאין ולוחצים **Install**.
 
-לחלק מהפלאגאינים יש דרישות נוספות, למשל חשבון בשירות חיצוני או כלים במחשב. הכול מפורט במדריך של כל פלאגאין, בטבלה למעלה.
+אפשר להתקין גם מתוך לשונית **Code**: בסשן מקומי שולחים `/plugin marketplace add PointStarIL/marcus-law-public-plugins`, לוחצים על **+** שליד תיבת ההודעה ובוחרים **Add plugins**.
+
+חלק מהפלאגאינים צריכים לרוץ על המחשב שלכם; המדריך של כל פלאגאין אומר איפה להשתמש בו. לחלק מהפלאגאינים יש גם דרישות נוספות, למשל חשבון בשירות חיצוני או כלים במחשב. הכול מפורט במדריך של כל פלאגאין, בטבלה למעלה.
 
 ### עדכונים
 
@@ -86,12 +87,15 @@ Every plugin here lives in a single marketplace named `marcus-law-public`. Add i
 /plugin install <plugin-name>@marcus-law-public
 ```
 
-**In the Claude desktop app (Windows or Mac), in the Code tab:**
+**In the Claude desktop app (Windows or Mac):**
 
-1. Start a local session in the **Code** tab.
-2. Send in the prompt box: `/plugin marketplace add PointStarIL/marcus-law-public-plugins`
-3. Click **+** next to the prompt box and choose **Add plugins** (or **Plugins**, then **Browse plugins**).
-4. Pick the plugin and install it for your user account.
+1. Open **Settings** (from the menu next to your name, bottom left) and go to **Plugins**.
+2. Choose **Add marketplace** and enter `PointStarIL/marcus-law-public-plugins` (or the full URL `https://github.com/PointStarIL/marcus-law-public-plugins`).
+3. The marketplace's plugins appear in the list. Pick one and click **Install**.
+
+You can also install from the **Code** tab: in a local session, send `/plugin marketplace add PointStarIL/marcus-law-public-plugins`, click **+** next to the prompt box, and choose **Add plugins**.
+
+Some plugins need to run on your computer; each plugin's guide says where to use it.
 
 Some plugins have extra requirements, such as an account with an outside service or tools on your computer. Each plugin's guide, linked in the table above, covers them.
 

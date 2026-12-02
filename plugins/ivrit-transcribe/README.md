@@ -24,7 +24,7 @@
 
 המדריך הזה מתחיל ממחשב Windows שאין בו כלום חוץ מאפליקציית Claude, ומסתיים בתמלול הראשון. אם אתם עובדים בטרמינל עם Claude Code, דלגו לפרק "מה צריך לפני ההתקנה" שלמטה.
 
-**חשוב:** הפלאגאין עובד ב**לשונית Code** של האפליקציה, בסשן מקומי על המחשב שלכם. רק שם הוא יכול לקרוא את ההקלטות מהדיסק ולהריץ את הסקריפטים. בצ'אט הרגיל של האפליקציה הוא לא יעבוד.
+**חשוב:** מתקינים את הפלאגאין מכל מקום באפליקציה, אבל **מתמללים בלשונית Code**, בסשן מקומי על המחשב שלכם. התמלול מריץ סקריפטים שצריכים לקרוא את ההקלטה מהדיסק ולהתחבר ל-RunPod. בצ'אט הרגיל הסקריפטים רצים בסביבה מבודדת בענן, שבדרך כלל אין לה גישה לא לקבצים שלכם ולא ל-RunPod.
 
 #### א. התקנת הכלים (פעם אחת, כחמש דקות)
 
@@ -58,18 +58,12 @@
 
 #### ג. התקנת הפלאגאין באפליקציה
 
-1. פתחו את אפליקציית Claude ועברו ללשונית **Code**.
-2. התחילו סשן מקומי ובחרו תיקייה לעבודה, למשל התיקייה שבה שמורות ההקלטות.
-3. בתיבת ההודעה הקלידו ושלחו:
+1. פתחו את אפליקציית Claude, ואז **Settings** (מהתפריט שליד השם, בפינה השמאלית התחתונה) ← **Plugins**.
+2. בחרו **Add marketplace** והזינו `PointStarIL/marcus-law-public-plugins`.
+3. מצאו ברשימה את **ivrit-transcribe** ולחצו **Install**.
+4. עברו ללשונית **Code**, התחילו סשן מקומי ובחרו תיקייה לעבודה, למשל התיקייה שבה שמורות ההקלטות. מכאן והלאה עובדים בלשונית הזו.
 
-   ```
-   /plugin marketplace add PointStarIL/marcus-law-public-plugins
-   ```
-
-4. לחצו על כפתור ה-**+** שליד תיבת ההודעה ובחרו **Add plugins**. אם מופיע **Plugins**, בחרו **Plugins** ואז **Browse plugins**.
-5. מצאו את **ivrit-transcribe**, בחרו אותו, ובחרו התקנה לחשבון שלכם (user), כדי שיעבוד בכל תיקייה.
-
-אם הפקודה בשלב 3 לא מתקבלת, אפשר להוסיף את המרקטפלייס גם מ-PowerShell: `claude plugin marketplace add PointStarIL/marcus-law-public-plugins`, ואז לחזור לשלב 4.
+**דרך חלופית, מתוך לשונית Code:** בסשן מקומי שלחו `/plugin marketplace add PointStarIL/marcus-law-public-plugins`, לחצו על **+** שליד תיבת ההודעה ובחרו **Add plugins** (או **Plugins** ואז **Browse plugins**), ובחרו את **ivrit-transcribe** עם התקנה לחשבון שלכם (user).
 
 #### ד. הקמת השרת בחשבון שלכם
 
@@ -255,7 +249,7 @@ Transcription runs on a GPU server on [RunPod](https://www.runpod.io), **in your
 
 This guide starts from a Windows PC with nothing but the Claude app and ends with your first transcript. If you use Claude Code in a terminal, skip to "Prerequisites".
 
-**Important:** the plugin runs in the app's **Code** tab, in a local session on your computer. Only there can it read recordings from your disk and run its scripts. It won't work in the app's regular chat.
+**Important:** you can install the plugin from anywhere in the app, but **transcribe in the Code tab**, in a local session on your computer. Transcription runs scripts that need to read the recording from your disk and connect to RunPod. In the regular chat, scripts run in an isolated cloud environment that usually can't reach your files or RunPod.
 
 #### A. Install the tools (once, about five minutes)
 
@@ -289,18 +283,12 @@ This guide starts from a Windows PC with nothing but the Claude app and ends wit
 
 #### C. Install the plugin in the app
 
-1. Open the Claude app and switch to the **Code** tab.
-2. Start a local session and pick a working folder, for example the folder where your recordings are.
-3. In the prompt box, type and send:
+1. Open the Claude app, then **Settings** (from the menu next to your name, bottom left) → **Plugins**.
+2. Choose **Add marketplace** and enter `PointStarIL/marcus-law-public-plugins`.
+3. Find **ivrit-transcribe** in the list and click **Install**.
+4. Switch to the **Code** tab, start a local session, and pick a working folder, for example the folder with your recordings. Work in this tab from here on.
 
-   ```
-   /plugin marketplace add PointStarIL/marcus-law-public-plugins
-   ```
-
-4. Click the **+** button next to the prompt box and choose **Add plugins**. If you see **Plugins** instead, choose **Plugins**, then **Browse plugins**.
-5. Find **ivrit-transcribe**, select it, and install it for your user account so it works in every folder.
-
-If the command in step 3 isn't accepted, you can add the marketplace from PowerShell instead: `claude plugin marketplace add PointStarIL/marcus-law-public-plugins`, then go back to step 4.
+**Alternative, from the Code tab:** in a local session, send `/plugin marketplace add PointStarIL/marcus-law-public-plugins`, click **+** next to the prompt box, choose **Add plugins** (or **Plugins**, then **Browse plugins**), and install **ivrit-transcribe** for your user account.
 
 #### D. Set up the server in your account
 
