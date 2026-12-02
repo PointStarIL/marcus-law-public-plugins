@@ -96,6 +96,14 @@ def check_plugin(pdir):
         err(pj, f"name ({data.get('name')}) שונה משם התיקייה ({os.path.basename(pdir)})")
     if not data.get("version"):
         err(pj, "חסר version. כל חבילה חייבת גרסה מפורשת (CLAUDE.md, סעיף 3)")
+    for doc in ("README.md", "CHANGELOG.md"):
+        if not os.path.isfile(os.path.join(pdir, doc)):
+            err(pdir, f"חסר {doc}. לכל פלאגאין ציבורי חייב להיות מדריך ויומן שינויים")
+    changelog = os.path.join(pdir, "CHANGELOG.md")
+    if data.get("version") and os.path.isfile(changelog):
+        with open(changelog, encoding="utf-8") as f:
+            if f"[{data['version']}]" not in f.read():
+                err(changelog, f"אין רשומה לגרסה {data['version']} שב-plugin.json")
     return data
 
 
@@ -136,7 +144,8 @@ def main():
         for path, msg in errors:
             print(f"✗ {path}\n    {msg}")
         return 1
-    print(f"✓ הכול תקין: {len(plugins) - 1} חבילות, {n_skills} סקיילים, marketplace.json")
+    n_plugins = sum(1 for d in plugins if os.path.basename(d) != TEMPLATE)
+    print(f"✓ הכול תקין: {n_plugins} חבילות, {n_skills} סקיילים, marketplace.json")
     return 0
 
 
