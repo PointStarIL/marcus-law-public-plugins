@@ -1,4 +1,4 @@
-# CHANGELOG — ivrit-transcribe
+# CHANGELOG: ivrit-transcribe
 
 ---
 
