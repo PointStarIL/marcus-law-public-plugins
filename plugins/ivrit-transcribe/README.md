@@ -50,11 +50,44 @@
 
 > **אם `python` פותח את Microsoft Store:** זה קיצור דרך של Windows. השתמשו ב-`py` במקום ב-`python`, או כבו אותו ב**הגדרות ← אפליקציות ← הגדרות אפליקציה מתקדמות ← כינויים להפעלת אפליקציות**, בשורות של `python.exe` ו-`python3.exe`.
 
-#### ב. חשבון ומפתח ב-RunPod
+#### ב. חשבון ב-RunPod: הרשמה, טעינת כסף ומפתח API
 
-1. הירשמו ב-[runpod.io](https://www.runpod.io), ובעמוד **Billing** טענו קרדיט (כמה דולרים מספיקים להתחלה).
-2. ב-[console.runpod.io](https://console.runpod.io): **Settings** ← **API Keys** ← **Create API Key**, עם הרשאה **All**.
-3. העתיקו את המפתח לפנקס זמני (Notepad). RunPod מציג אותו פעם אחת בלבד. **אל תדביקו אותו בשיחה עם Claude.**
+התמלול רץ בחשבון RunPod שלכם, ולכן צריך שלושה דברים: חשבון, יתרה בחשבון, ומפתח API. זה לוקח כעשר דקות, פעם אחת.
+
+**1. פתיחת חשבון**
+
+1. היכנסו ל-[runpod.io](https://www.runpod.io) ולחצו **Sign Up**.
+2. הירשמו עם כתובת מייל או עם חשבון Google, ואשרו את המייל ש-RunPod שולח.
+3. בסיום תגיעו ללוח הבקרה, [console.runpod.io](https://console.runpod.io).
+
+**2. טעינת כסף לחשבון**
+
+RunPod עובד בתשלום מראש: טוענים יתרה, והשימוש יורד ממנה.
+
+1. בלוח הבקרה פתחו את עמוד [Billing](https://www.console.runpod.io/user/billing).
+2. בחרו סכום ושלמו בכרטיס אשראי. אפשר להתחיל ב-10 דולר, וזה מספיק להרבה שעות תמלול.
+3. היתרה מופיעה בראש העמוד מיד אחרי התשלום.
+
+כדאי לדעת לפני התשלום:
+
+- **היתרה לא מוחזרת.** כסף שנטען אפשר להשתמש בו רק בשירותי RunPod, ואי אפשר למשוך אותו. לכן עדיף להתחיל בסכום קטן.
+- **אם הכרטיס נדחה:** אל תנסו כמה כרטיסים ברצף. זה עלול לגרום לחסימה זמנית של כל התשלומים לכ-24 שעות. התקשרו קודם לחברת האשראי ובקשו לאשר תשלום ל-RunPod, שמחייב דרך Stripe בחו"ל.
+- **כרטיס נטען (prepaid):** RunPod ממליצים לטעון בו לפחות 100 דולר בכל עסקה, כי סכומים קטנים נדחים לעיתים קרובות.
+- **התראה על יתרה נמוכה:** ב-**Settings**, תחת Notification Settings, אפשר לקבוע סכום שמתחתיו תקבלו מייל.
+- **טעינה אוטומטית:** בעמוד Billing אפשר להפעיל חיוב אוטומטי כשהיתרה יורדת. לשימוש בתמלול בלבד בדרך כלל אין בזה צורך.
+
+**3. יצירת מפתח API**
+
+1. בלוח הבקרה פתחו **Settings** ← **API Keys** ולחצו **Create API Key**.
+2. תנו למפתח שם, למשל `transcribe-setup`, ובחרו הרשאה **All**. ההרשאה המלאה נחוצה רק כדי שהסקריפט יקים את השרת בפעם הראשונה; אחרי ההקמה מחליפים אותה במפתח מוגבל (שלב 4 בהמשך).
+3. העתיקו את המפתח לפנקס זמני (Notepad). RunPod מציג אותו **פעם אחת בלבד**; אם הוא אבד, מוחקים אותו ויוצרים חדש.
+4. **אל תדביקו את המפתח בשיחה עם Claude, במייל או בהודעה.** מי שמחזיק בו יכול לחייב את החשבון שלכם.
+
+**המדריכים הרשמיים של RunPod**
+
+- [חיוב, יתרה ואמצעי תשלום (Billing overview)](https://docs.runpod.io/accounts-billing/billing)
+- [מה עושים כשכרטיס האשראי נדחה](https://docs.runpod.io/accounts-billing/manage-payment-cards)
+- [יצירה וניהול של מפתחות API](https://docs.runpod.io/get-started/api-keys)
 
 #### ג. התקנת הפלאגאין באפליקציה
 
@@ -89,18 +122,13 @@
 | **Claude Code** או אפליקציית Claude למחשב עם תמיכה בפלאגאינים | [claude.com/download](https://claude.com/download) |
 | **Python 3.9 ומעלה** | Windows: `winget install Python.Python.3.12`. macOS ולינוקס: בדרך כלל כבר מותקן |
 | **ffmpeg** | Windows: `winget install Gyan.FFmpeg`. macOS: `brew install ffmpeg`. לינוקס: `sudo apt install ffmpeg` |
-| **חשבון RunPod עם קרדיט** | נרשמים ב-[runpod.io](https://www.runpod.io) וטוענים קרדיט ב-Billing. כמה דולרים מספיקים להרבה שעות תמלול |
+| **חשבון RunPod עם יתרה ומפתח API** | הסבר מלא בפרק "ב. חשבון ב-RunPod" שלמעלה |
 
 אחרי התקנת Python או ffmpeg ב-Windows צריך לפתוח חלון טרמינל חדש, כדי שהפקודות יזוהו.
 
-### שלב 1: יצירת מפתח API ב-RunPod
+### שלב 1: חשבון RunPod, יתרה ומפתח API
 
-1. נכנסים ל-[console.runpod.io](https://console.runpod.io).
-2. בתפריט: **Settings** ואז **API Keys**, ולוחצים **Create API Key**.
-3. נותנים למפתח שם (למשל `transcribe-setup`) ובוחרים הרשאה **All**. ההרשאה המלאה נחוצה רק להקמה הראשונית; בשלב 4 מחליפים אותה במפתח מוגבל.
-4. מעתיקים את המפתח. RunPod מציג אותו פעם אחת בלבד.
-
-**לעולם אל תדביק את המפתח בשיחה עם Claude.** הוא מוזן רק בטרמינל, בהקלדה מוסתרת.
+פותחים חשבון, טוענים כסף ויוצרים מפתח API עם הרשאה **All**, לפי פרק "ב. חשבון ב-RunPod" שלמעלה. הפרק הזה זהה בכל מערכת הפעלה.
 
 ### שלב 2: התקנת הפלאגאין
 
@@ -275,11 +303,44 @@ This guide starts from a Windows PC with nothing but the Claude app and ends wit
 
 > **If `python` opens the Microsoft Store:** that's a Windows shortcut. Use `py` instead of `python`, or turn it off under **Settings → Apps → Advanced app settings → App execution aliases** for `python.exe` and `python3.exe`.
 
-#### B. RunPod account and key
+#### B. RunPod account: sign up, add funds, create an API key
 
-1. Sign up at [runpod.io](https://www.runpod.io) and add credit on the **Billing** page (a few dollars is plenty to start).
-2. In [console.runpod.io](https://console.runpod.io): **Settings → API Keys → Create API Key**, with **All** permissions.
-3. Copy the key into a temporary Notepad window. RunPod shows it only once. **Don't paste it into a chat with Claude.**
+Transcription runs in your own RunPod account, so you need three things: an account, a balance, and an API key. It takes about ten minutes, once.
+
+**1. Create an account**
+
+1. Go to [runpod.io](https://www.runpod.io) and click **Sign Up**.
+2. Sign up with an email address or a Google account, and confirm the email RunPod sends.
+3. You'll land in the dashboard, [console.runpod.io](https://console.runpod.io).
+
+**2. Add funds**
+
+RunPod is prepaid: you load a balance and usage is deducted from it.
+
+1. In the dashboard, open the [Billing](https://www.console.runpod.io/user/billing) page.
+2. Choose an amount and pay by credit card. You can start with $10, which covers many hours of transcription.
+3. The balance appears at the top of the page right after payment.
+
+Good to know before you pay:
+
+- **Credits are non-refundable.** Loaded funds can only be used for RunPod services and can't be withdrawn, so start small.
+- **If your card is declined:** don't try several cards in a row; that can temporarily block all payments for about 24 hours. Call your card issuer first and ask them to approve payments to RunPod (charged through Stripe).
+- **Prepaid cards:** RunPod recommends at least $100 per transaction, since small amounts are often declined.
+- **Low-balance alerts:** under **Settings**, in Notification Settings, set an amount below which you get an email.
+- **Auto-pay:** the Billing page can top up automatically when the balance runs low. For transcription alone this is usually unnecessary.
+
+**3. Create an API key**
+
+1. In the dashboard, open **Settings → API Keys** and click **Create API Key**.
+2. Name it, for example `transcribe-setup`, and choose **All** permissions. Full access is only needed so the setup script can create the server the first time; afterwards you replace it with a restricted key (step 4 below).
+3. Copy the key into a temporary Notepad window. RunPod shows it **only once**; if you lose it, delete it and create a new one.
+4. **Don't paste the key into a chat with Claude, an email, or a message.** Anyone who has it can charge your account.
+
+**RunPod's official guides**
+
+- [Billing, balance, and payment methods](https://docs.runpod.io/accounts-billing/billing)
+- [What to do when your card is declined](https://docs.runpod.io/accounts-billing/manage-payment-cards)
+- [Creating and managing API keys](https://docs.runpod.io/get-started/api-keys)
 
 #### C. Install the plugin in the app
 
@@ -314,18 +375,13 @@ You can also drag the recording into the prompt box. The first run starts the se
 | **Claude Code**, or the Claude desktop app with plugin support | [claude.com/download](https://claude.com/download) |
 | **Python 3.9+** | Windows: `winget install Python.Python.3.12`. macOS and Linux: usually preinstalled |
 | **ffmpeg** | Windows: `winget install Gyan.FFmpeg`. macOS: `brew install ffmpeg`. Linux: `sudo apt install ffmpeg` |
-| **A RunPod account with credit** | Sign up at [runpod.io](https://www.runpod.io) and add credit under Billing. A few dollars covers many hours of transcription |
+| **A RunPod account with a balance and an API key** | Full walkthrough in "B. RunPod account" above |
 
 On Windows, open a new terminal window after installing Python or ffmpeg so the commands are found.
 
-### Step 1: Create a RunPod API key
+### Step 1: RunPod account, balance, and API key
 
-1. Go to [console.runpod.io](https://console.runpod.io).
-2. Open **Settings**, then **API Keys**, and click **Create API Key**.
-3. Name it (for example `transcribe-setup`) and choose **All** permissions. Full access is only needed for the one-time setup; step 4 replaces it with a restricted key.
-4. Copy the key. RunPod shows it only once.
-
-**Never paste the key into a chat with Claude.** It is entered only in a terminal, with hidden input.
+Create an account, add funds, and create an API key with **All** permissions, following "B. RunPod account" above. It's the same on every operating system.
 
 ### Step 2: Install the plugin
 
