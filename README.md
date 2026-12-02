@@ -18,6 +18,14 @@
 | [`ivrit-transcribe`](plugins/ivrit-transcribe) | 1.0.0 | תמלול הקלטות בעברית עם המודל המלא של ivrit.ai, כולל הפרדת דוברים, על שרת בחשבון ה-RunPod שלך. דורש חשבון RunPod עם יתרה ומפתח API. כולל סקיל אחד ושתי פקודות. | [README](plugins/ivrit-transcribe/README.md) |
 <!-- PLUGINS:END -->
 
+<div dir="rtl">
+
+> **לפני שמתקינים את `ivrit-transcribe`:** צריך חשבון ב-RunPod, יתרה בחשבון ומפתח API. ההסבר המלא, צעד אחר צעד ועם קישורים למדריכים של RunPod: [פתיחת חשבון RunPod, טעינת כסף ויצירת מפתח API](plugins/ivrit-transcribe/README.md#runpod-account-he).
+
+</div>
+
+> **Before installing `ivrit-transcribe`:** you need a RunPod account, a balance, and an API key. Step-by-step guide with links to RunPod's docs: [RunPod account, funds, and API key](plugins/ivrit-transcribe/README.md#runpod-account-en).
+
 ---
 
 <div dir="rtl">
