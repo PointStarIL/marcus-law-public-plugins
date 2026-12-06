@@ -1,0 +1,21 @@
+{
+  "name": "legal-privacy",
+  "version": "1.0.0",
+  "description": "פרטיות במשרד עורכי דין: OCR והשחרה מקומיים בלי שתוכן המסמך נכנס לחלון ההקשר, החלטה לאן מותר לשלוח חומר לקוח לפי טבלת ניתוב של המשרד, ומיפוי מידע של לקוח לבקשת עיון, מחיקה או סגירת תיק. כוללת 4 סקיילים.",
+  "author": {
+    "name": "Chaim Marcus"
+  },
+  "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "hebrew",
+    "privacy",
+    "ocr",
+    "redaction"
+  ],
+  "dependencies": [
+    "law-office-profile"
+  ]
+}

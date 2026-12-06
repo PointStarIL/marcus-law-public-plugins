@@ -1,0 +1,22 @@
+{
+  "name": "arnona-appeal-committee",
+  "version": "1.0.0",
+  "description": "לחברי ועדות ערר לארנונה ולמי שכותב עבורן: פתיחת תיק וארגונו, חילוץ טענות, בדיקה מול צו הארנונה, החלטות ביניים והחלטה סופית תמציתית ב-DOCX. כוללת 6 סקיילים.",
+  "author": {
+    "name": "Chaim Marcus"
+  },
+  "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "hebrew",
+    "arnona",
+    "appeal-committee",
+    "decisions"
+  ],
+  "dependencies": [
+    "law-office-profile",
+    "legal-drafting"
+  ]
+}

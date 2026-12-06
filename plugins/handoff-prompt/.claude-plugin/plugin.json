@@ -1,0 +1,16 @@
+{
+  "name": "handoff-prompt",
+  "version": "1.0.0",
+  "description": "מכין \"הנדוף\": פרומפט פתיחה קצר ועצמאי להמשך עבודה בשיחה חדשה, עם רקע, החלטות, נתיבי קבצים מדויקים, המשימה הבאה ומה לא לעשות שוב, ושומר עותק בתיק. כוללת סקיל אחד.",
+  "author": {
+    "name": "Chaim Marcus"
+  },
+  "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "license": "MIT",
+  "keywords": [
+    "hebrew",
+    "handoff",
+    "productivity"
+  ]
+}

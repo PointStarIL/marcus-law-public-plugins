@@ -1,0 +1,22 @@
+{
+  "name": "law-practice",
+  "version": "1.0.0",
+  "description": "ניהול תיקים ולקוחות במשרד שמייצג בביטוח לאומי ובדיני עבודה: מיון פנייה והחלטת ביטוח לאומי, ארגון תיקיית לקוח, הכנה לדיון, סיכום פגישה, מכתבים ללקוח, תמונת מצב ועבודה מול Klear, הצעת שכר טרחה, דוח גישה ישירה לסיוע המשפטי, ניתוח אבחון ADHD, סינון עילות בדיני עבודה, מיון דואר ובדיקת חיבורים. כוללת 17 סקיילים.",
+  "author": {
+    "name": "Chaim Marcus"
+  },
+  "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "hebrew",
+    "practice-management",
+    "national-insurance",
+    "labor",
+    "klear"
+  ],
+  "dependencies": [
+    "law-office-profile"
+  ]
+}
