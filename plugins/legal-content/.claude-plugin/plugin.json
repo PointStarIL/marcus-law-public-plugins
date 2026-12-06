@@ -1,9 +1,10 @@
 {
   "name": "legal-content",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "תוכן למשרד: מצגות PowerPoint בעברית בעיצוב מאופק לקהל משפטי, מאמרים דו-לשוניים לאתר המשרד עם בדיקת טענות פרסומיות, ותשאול Google NotebookLM עם ציטוטים. כוללת 3 סקיילים.",
   "author": {
-    "name": "Chaim Marcus"
+    "name": "Chaim Marcus",
+    "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
   },
   "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
   "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",

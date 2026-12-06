@@ -1,14 +1,20 @@
 {
   "name": "ivrit-transcribe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "תמלול הקלטות בעברית עם המודל המלא של ivrit.ai, על נקודת קצה פרטית ב-RunPod בחשבון שלך. כולל הפרדת דוברים, חותמות זמן, והגדרה אוטומטית של נקודת הקצה ממפתח API בלבד.",
   "author": {
     "name": "Chaim Marcus",
-    "email": "chaim@marcus-law.co.il",
-    "url": "https://marcus-law.co.il"
+    "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
   },
   "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
   "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
   "license": "MIT",
-  "keywords": ["hebrew", "transcription", "ivrit.ai", "runpod", "whisper", "diarization"]
+  "keywords": [
+    "hebrew",
+    "transcription",
+    "ivrit.ai",
+    "runpod",
+    "whisper",
+    "diarization"
+  ]
 }

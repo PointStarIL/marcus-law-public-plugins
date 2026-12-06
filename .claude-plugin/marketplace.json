@@ -2,7 +2,7 @@
   "name": "marcus-law-public",
   "owner": {
     "name": "Chaim Marcus",
-    "email": "chaim@marcus-law.co.il"
+    "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
   },
   "metadata": {
     "description": "פלאגאינים ציבוריים של משרד עורכי דין חיים מרכוס לשימוש חופשי"
@@ -21,7 +21,7 @@
       ],
       "author": {
         "name": "Chaim Marcus",
-        "email": "chaim@marcus-law.co.il"
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -36,7 +36,8 @@
         "profile"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -54,7 +55,8 @@
         "wikisource"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -70,7 +72,8 @@
         "citations"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -87,7 +90,8 @@
         "drafting"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -103,7 +107,8 @@
         "decisions"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -119,7 +124,8 @@
         "decisions"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -136,7 +142,8 @@
         "klear"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -152,7 +159,8 @@
         "redaction"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -168,7 +176,8 @@
         "notebooklm"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     },
     {
@@ -182,7 +191,8 @@
         "productivity"
       ],
       "author": {
-        "name": "Chaim Marcus"
+        "name": "Chaim Marcus",
+        "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
       }
     }
   ]
