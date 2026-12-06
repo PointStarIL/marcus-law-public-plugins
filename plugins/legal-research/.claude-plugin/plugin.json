@@ -1,0 +1,23 @@
+{
+  "name": "legal-research",
+  "version": "1.0.0",
+  "description": "מחקר משפטי בעברית דרך הקונקטורים של נבו ו-LawMate, כל מאגר במסלול נפרד, עם קריאת טקסט מלא לפני כל ציטוט, חיפוש הצד השני, OCR למסמכים סרוקים ולוח תוצאות. כולל גם זיקוק שאלות לנבו ממסמכי תיק, נוסח חוקים מספר החוקים הפתוח, טבלת יסודות והוכחה, ובדיקה אם דין שמקודד בסקיילים השתנה. כוללת 5 סקיילים.",
+  "author": {
+    "name": "Chaim Marcus"
+  },
+  "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "hebrew",
+    "research",
+    "nevo",
+    "lawmate",
+    "legislation",
+    "wikisource"
+  ],
+  "dependencies": [
+    "law-office-profile"
+  ]
+}

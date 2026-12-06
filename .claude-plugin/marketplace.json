@@ -23,6 +23,167 @@
         "name": "Chaim Marcus",
         "email": "chaim@marcus-law.co.il"
       }
+    },
+    {
+      "name": "law-office-profile",
+      "source": "./plugins/law-office-profile",
+      "description": "ראיון פתיחה (cold-start-interview) שבונה פרופיל משרד: שם המשרד ועורכי הדין, חתימה, תחומי עיסוק ופורומים, מערכת ניהול תיקים ותיקיות, קונקטורים, מקור המפתחות, סגנון כתיבה וכללי פרטיות. כל שאר הפלאגאינים המשפטיים קוראים את הפרופיל במקום ערכים קשיחים. כולל סקיל אחד. מומלץ להתקין ראשון.",
+      "category": "productivity",
+      "tags": [
+        "legal",
+        "hebrew",
+        "onboarding",
+        "profile"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "legal-research",
+      "source": "./plugins/legal-research",
+      "description": "מחקר משפטי בעברית דרך הקונקטורים של נבו ו-LawMate, כל מאגר במסלול נפרד, עם קריאת טקסט מלא לפני כל ציטוט, חיפוש הצד השני, OCR למסמכים סרוקים ולוח תוצאות. כולל גם זיקוק שאלות לנבו ממסמכי תיק, נוסח חוקים מספר החוקים הפתוח, טבלת יסודות והוכחה, ובדיקה אם דין שמקודד בסקיילים השתנה. כוללת 5 סקיילים.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "research",
+        "nevo",
+        "lawmate",
+        "legislation",
+        "wikisource"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "legal-caselaw",
+      "source": "./plugins/legal-caselaw",
+      "description": "מסד פסיקה פרטי ב-Obsidian: תיעוד פסקי דין לקביעות מאומתות עם מראה מקום ומעקב אזכורים, שליפת אסמכתאות מופרדות לפי רמת אימות, ופאנל סוכנים שמאשר קביעות ממתינות. כוללת 3 סקיילים.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "caselaw",
+        "obsidian",
+        "citations"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "legal-drafting",
+      "source": "./plugins/legal-drafting",
+      "description": "ניסוח ועיצוב מסמכים משפטיים בעברית: מנוע DOCX עברי אחיד (RTL, David, מספור), עריכה מתקדמת עם מעקב שינויים והערות, שכפול מסמך קיים, כריכת נספחים ל-PDF, מכתב דרישה בדיני עבודה ובדיקה לפני שליחה. כוללת 7 סקיילים.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "docx",
+        "rtl",
+        "pdf",
+        "drafting"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "planning-appeal-committee",
+      "source": "./plugins/planning-appeal-committee",
+      "description": "לחברי ועדות ערר לתכנון ובנייה ולמי שכותב עבורן: ארגון תיק ערר ו-OCR, חילוץ טענות והכנת פרקי רקע, מעקב אחר הוראה תכנונית עד המועד הקובע, כתיבה, סידור, אימות וביקורת של החלטות, ולמידה מתיקוני היו\"ר. כוללת 9 סקיילים וסוכן.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "planning",
+        "appeal-committee",
+        "decisions"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "arnona-appeal-committee",
+      "source": "./plugins/arnona-appeal-committee",
+      "description": "לחברי ועדות ערר לארנונה ולמי שכותב עבורן: פתיחת תיק וארגונו, חילוץ טענות, בדיקה מול צו הארנונה, החלטות ביניים והחלטה סופית תמציתית ב-DOCX. כוללת 6 סקיילים.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "arnona",
+        "appeal-committee",
+        "decisions"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "law-practice",
+      "source": "./plugins/law-practice",
+      "description": "ניהול תיקים ולקוחות במשרד שמייצג בביטוח לאומי ובדיני עבודה: מיון פנייה והחלטת ביטוח לאומי, ארגון תיקיית לקוח, הכנה לדיון, סיכום פגישה, מכתבים ללקוח, תמונת מצב ועבודה מול Klear, הצעת שכר טרחה, דוח גישה ישירה לסיוע המשפטי, ניתוח אבחון ADHD, סינון עילות בדיני עבודה, מיון דואר ובדיקת חיבורים. כוללת 17 סקיילים.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "practice-management",
+        "national-insurance",
+        "labor",
+        "klear"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "legal-privacy",
+      "source": "./plugins/legal-privacy",
+      "description": "פרטיות במשרד עורכי דין: OCR והשחרה מקומיים בלי שתוכן המסמך נכנס לחלון ההקשר, החלטה לאן מותר לשלוח חומר לקוח לפי טבלת ניתוב של המשרד, ומיפוי מידע של לקוח לבקשת עיון, מחיקה או סגירת תיק. כוללת 4 סקיילים.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "privacy",
+        "ocr",
+        "redaction"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "legal-content",
+      "source": "./plugins/legal-content",
+      "description": "תוכן למשרד: מצגות PowerPoint בעברית בעיצוב מאופק לקהל משפטי, מאמרים דו-לשוניים לאתר המשרד עם בדיקת טענות פרסומיות, ותשאול Google NotebookLM עם ציטוטים. כוללת 3 סקיילים.",
+      "category": "legal",
+      "tags": [
+        "legal",
+        "hebrew",
+        "pptx",
+        "articles",
+        "notebooklm"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
+    },
+    {
+      "name": "handoff-prompt",
+      "source": "./plugins/handoff-prompt",
+      "description": "מכין \"הנדוף\": פרומפט פתיחה קצר ועצמאי להמשך עבודה בשיחה חדשה, עם רקע, החלטות, נתיבי קבצים מדויקים, המשימה הבאה ומה לא לעשות שוב, ושומר עותק בתיק. כוללת סקיל אחד.",
+      "category": "productivity",
+      "tags": [
+        "hebrew",
+        "handoff",
+        "productivity"
+      ],
+      "author": {
+        "name": "Chaim Marcus"
+      }
     }
   ]
 }

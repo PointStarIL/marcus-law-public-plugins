@@ -1,0 +1,22 @@
+{
+  "name": "legal-drafting",
+  "version": "1.0.0",
+  "description": "ניסוח ועיצוב מסמכים משפטיים בעברית: מנוע DOCX עברי אחיד (RTL, David, מספור), עריכה מתקדמת עם מעקב שינויים והערות, שכפול מסמך קיים, כריכת נספחים ל-PDF, מכתב דרישה בדיני עבודה ובדיקה לפני שליחה. כוללת 7 סקיילים.",
+  "author": {
+    "name": "Chaim Marcus"
+  },
+  "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "hebrew",
+    "docx",
+    "rtl",
+    "pdf",
+    "drafting"
+  ],
+  "dependencies": [
+    "law-office-profile"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "legal-caselaw",
+  "version": "1.0.0",
+  "description": "מסד פסיקה פרטי ב-Obsidian: תיעוד פסקי דין לקביעות מאומתות עם מראה מקום ומעקב אזכורים, שליפת אסמכתאות מופרדות לפי רמת אימות, ופאנל סוכנים שמאשר קביעות ממתינות. כוללת 3 סקיילים.",
+  "author": {
+    "name": "Chaim Marcus"
+  },
+  "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "hebrew",
+    "caselaw",
+    "obsidian",
+    "citations"
+  ],
+  "dependencies": [
+    "law-office-profile"
+  ]
+}
