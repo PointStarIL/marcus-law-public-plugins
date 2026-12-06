@@ -4,11 +4,12 @@
   "description": "תיאור קצר בעברית: מה הפלאגאין עושה ולמי הוא מיועד. מוצג גם בטבלה ב-README הראשי.",
   "author": {
     "name": "Chaim Marcus",
-    "email": "chaim@marcus-law.co.il",
-    "url": "https://marcus-law.co.il"
+    "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
   },
   "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
   "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
   "license": "MIT",
-  "keywords": ["hebrew"]
+  "keywords": [
+    "hebrew"
+  ]
 }

@@ -1,9 +1,10 @@
 {
   "name": "planning-appeal-committee",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "לחברי ועדות ערר לתכנון ובנייה ולמי שכותב עבורן: ארגון תיק ערר ו-OCR, חילוץ טענות והכנת פרקי רקע, מעקב אחר הוראה תכנונית עד המועד הקובע, כתיבה, סידור, אימות וביקורת של החלטות, ולמידה מתיקוני היו\"ר. כוללת 9 סקיילים וסוכן.",
   "author": {
-    "name": "Chaim Marcus"
+    "name": "Chaim Marcus",
+    "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
   },
   "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
   "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",

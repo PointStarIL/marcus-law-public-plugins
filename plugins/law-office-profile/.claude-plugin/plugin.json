@@ -1,9 +1,10 @@
 {
   "name": "law-office-profile",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ראיון פתיחה (cold-start-interview) שבונה פרופיל משרד: שם המשרד ועורכי הדין, חתימה, תחומי עיסוק ופורומים, מערכת ניהול תיקים ותיקיות, קונקטורים, מקור המפתחות, סגנון כתיבה וכללי פרטיות. כל שאר הפלאגאינים המשפטיים קוראים את הפרופיל במקום ערכים קשיחים. כולל סקיל אחד. מומלץ להתקין ראשון.",
   "author": {
-    "name": "Chaim Marcus"
+    "name": "Chaim Marcus",
+    "url": "https://github.com/PointStarIL/marcus-law-public-plugins"
   },
   "homepage": "https://github.com/PointStarIL/marcus-law-public-plugins",
   "repository": "https://github.com/PointStarIL/marcus-law-public-plugins",
