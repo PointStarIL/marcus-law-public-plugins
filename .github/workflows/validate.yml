@@ -16,11 +16,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # היסטוריה מלאה, כדי שענף הבסיס יהיה זמין להשוואת גרסאות
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pyyaml==6.0.2 python-docx==1.2.0
       - run: python3 scripts/validate-repo.py
+      - name: בדיקת העלאת גרסה מול ענף הבסיס וגודל frontmatter
+        run: python3 scripts/check-plugin-versions.py
+        env:
+          VALIDATE_BASE_REF: origin/${{ github.base_ref || 'main' }}
       - run: python3 scripts/update-readme.py --check
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
       - run: python3 -m unittest discover -s tests -v
